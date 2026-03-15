@@ -1,0 +1,315 @@
+[
+  {
+    "company": "TCS",
+    "ticker": "TCS.NS",
+    "earnings_date": "2026-01-12",
+    "market": {
+      "pre_week": {
+        "2026-01-05": 3158.68,
+        "2026-01-06": 3197.67,
+        "2026-01-07": 3236.76,
+        "2026-01-08": 3146.7,
+        "2026-01-09": 3150.53
+      },
+      "post_week": {
+        "2026-01-12": 3181.76,
+        "2026-01-13": 3209.65,
+        "2026-01-14": 3135.5,
+        "2026-01-15": 3135.5,
+        "2026-01-16": 3206.7,
+        "2026-01-19": 3163.6
+      },
+      "price_change_pct": 0.99,
+      "pre_close": 3150.53,
+      "post_open": 3181.76
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d70edbab-d5b2-47ae-8820-efacc5052d13.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d59af2b6-34c7-4ca1-9455-f4899e5f26cf.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7fa78f01-221c-47fe-a83d-098bc43b0de7.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/56f7fbb9-5cf4-49e1-95ef-62af7ad2a999.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9cee0fdb-07a3-4dc6-af7a-40dce51e1348.pdf"
+        }
+      ],
+      "links_found": 37,
+      "preview": "Documents Announcements Recent Important Search All Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015 9 Mar - TPG Terabyte invested INR 199.36 crore in HyperVault; HyperVault ceased being TCS wholly-owned (9 Mar 2026). Press Release - TCS Launches Gemini Experience Center In The US To Help Accelerate AI-Powered Manufacturing 9 Mar - TCS opens seventh Gemini Experience Center in Troy,"
+    }
+  },
+  {
+    "company": "HDFC Bank",
+    "ticker": "HDFCBANK.NS",
+    "earnings_date": "2026-01-17",
+    "market": {
+      "pre_week": {
+        "2026-01-09": 939.0,
+        "2026-01-12": 936.95,
+        "2026-01-13": 937.35,
+        "2026-01-14": 925.45,
+        "2026-01-15": 925.45,
+        "2026-01-16": 931.1
+      },
+      "post_week": {
+        "2026-01-19": 927.9,
+        "2026-01-20": 931.2,
+        "2026-01-21": 920.35,
+        "2026-01-22": 918.7,
+        "2026-01-23": 916.1
+      },
+      "price_change_pct": -0.34,
+      "pre_close": 931.1,
+      "post_open": 927.9
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6e45f8a0-0fe6-40a3-8e5a-51c53713e6f0.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/145964f9-580c-4d3f-b239-759f7b6a7a28.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1268138-e288-4335-9764-7a944dfa3570.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ff4ae1b4-cf07-4f6d-b097-3bd8139fb570.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a7e4ad26-5c9e-4ffe-a610-28241b35c3b0.pdf"
+        }
+      ],
+      "links_found": 17,
+      "preview": "Documents Announcements Recent Important Search All Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot 1d Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 4 Mar - Of schedule of analyst/ Institutional Investor Meetings under Regulation 30 of the SEBI (LODR) Regulations, 2015 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 27 Feb Announcement u"
+    }
+  },
+  {
+    "company": "ICICI Bank",
+    "ticker": "ICICIBANK.NS",
+    "earnings_date": "2026-01-17",
+    "market": {
+      "pre_week": {
+        "2026-01-09": 1404.3,
+        "2026-01-12": 1413.1,
+        "2026-01-13": 1437.0,
+        "2026-01-14": 1418.4,
+        "2026-01-15": 1418.4,
+        "2026-01-16": 1410.8
+      },
+      "post_week": {
+        "2026-01-19": 1380.6,
+        "2026-01-20": 1375.8,
+        "2026-01-21": 1349.0,
+        "2026-01-22": 1345.5,
+        "2026-01-23": 1343.4
+      },
+      "price_change_pct": -2.14,
+      "pre_close": 1410.8,
+      "post_open": 1380.6
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2941b192-7144-4566-874a-a0d4124a003f.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/about-us/2026/transcript-earnings-call-jan2026.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://stockdiscovery.s3.amazonaws.com/insight/india/4255/Conference%20Call/CC-Sep25.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.icicibank.com/content/dam/icicibank/india/managed-assets/docs/about-us/2026/transcript-for-earnings-call-held-on-july-19-2025.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a691340-05c5-4029-a15f-cdd78f457400.pdf"
+        }
+      ],
+      "links_found": 41,
+      "preview": "Documents Announcements Recent Important Search All Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 2d - ICICI Bank has allotted 491,900 equity shares of face value of Rs. 2 each on March 13, 2026 under ICICI Bank Employees Stock Option Scheme \u2026 Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015 9 Mar - Schedul"
+    }
+  },
+  {
+    "company": "Reliance",
+    "ticker": "RELIANCE.NS",
+    "earnings_date": "2026-01-16",
+    "market": {
+      "pre_week": {
+        "2026-01-08": 1470.6,
+        "2026-01-09": 1475.3,
+        "2026-01-12": 1483.2,
+        "2026-01-13": 1452.8,
+        "2026-01-14": 1458.8,
+        "2026-01-15": 1458.8
+      },
+      "post_week": {
+        "2026-01-16": 1457.9,
+        "2026-01-19": 1413.6,
+        "2026-01-20": 1394.0,
+        "2026-01-21": 1404.6,
+        "2026-01-22": 1402.5,
+        "2026-01-23": 1386.1
+      },
+      "price_change_pct": -0.06,
+      "pre_close": 1458.8,
+      "post_open": 1457.9
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/26290395-526a-441f-a347-c8ac12e4adf3.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/26290395-526a-441f-a347-c8ac12e4adf3.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f2454c0f-aad9-4d23-add0-dfe3d49aa8d6.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/38a33049-ed9e-4544-ace5-a92e5f984f23.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b6203612-be21-4d28-ace9-6496cd3fb8b2.pdf"
+        }
+      ],
+      "links_found": 17,
+      "preview": "Documents Announcements Recent Important Search All Media Statement 10 Mar - Reliance to maximize Jamnagar LPG output and divert KG-D6 gas to priority sectors per government guidance (10 Mar 2026) Update On Institutional Investors'' Meeting 10 Mar - RIL executives met investors at JP Morgan India Forum in Singapore on March 9-10, 2026; no UPSI disclosed. Media Release - Reliance Retail Limited Acq"
+    }
+  },
+  {
+    "company": "Bajaj Finance",
+    "ticker": "BAJFINANCE.NS",
+    "earnings_date": "2026-02-03",
+    "market": {
+      "pre_week": {
+        "2026-01-27": 914.7,
+        "2026-01-28": 935.15,
+        "2026-01-29": 935.15,
+        "2026-01-30": 929.85,
+        "2026-02-02": 903.7
+      },
+      "post_week": {
+        "2026-02-03": 964.4,
+        "2026-02-04": 963.3,
+        "2026-02-05": 964.75,
+        "2026-02-06": 981.7,
+        "2026-02-09": 983.15,
+        "2026-02-10": 965.6
+      },
+      "price_change_pct": 6.72,
+      "pre_close": 903.7,
+      "post_open": 964.4
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome7 Feb - Uploaded Q3 FY26 earnings transcript; INR1,406cr accelerated provision, INR265cr labor-code charge, INR1,416cr BHFL sale gain.",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6eb34dc2-bde9-4df5-8b93-aad3d461140e.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6eb34dc2-bde9-4df5-8b93-aad3d461140e.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/39ea369b-a7b8-42e8-b787-2d1df4efa020.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6594e53b-4085-487c-bf57-005b291a8237.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b5b2e46c-df69-4427-b981-219268c6c43c.pdf"
+        }
+      ],
+      "links_found": 36,
+      "preview": "Documents Announcements Recent Important Search All Announcement Under Regulation 30 (LODR)-Issue Of Securities 20 Feb - Allotted 250,000 NCDs totaling Rs.2,500.20 crore on 20 Feb 2026; coupons 7.40% and 7.55%. Announcement under Regulation 30 (LODR)-Issue of Securities 12 Feb - Allotment of 50,000 secured NCDs totaling Rs.500 crore on 12 Feb 2026; 729-day tenor, 7.31% coupon. Announcement under R"
+    }
+  },
+  {
+    "company": "Asian Paints",
+    "ticker": "ASIANPAINT.NS",
+    "earnings_date": "2026-01-27",
+    "market": {
+      "pre_week": {
+        "2026-01-19": 2754.0,
+        "2026-01-20": 2675.6,
+        "2026-01-21": 2661.1,
+        "2026-01-22": 2703.8,
+        "2026-01-23": 2703.7
+      },
+      "post_week": {
+        "2026-01-27": 2622.8,
+        "2026-01-28": 2511.8,
+        "2026-01-29": 2416.0,
+        "2026-01-30": 2428.3,
+        "2026-02-02": 2402.0,
+        "2026-02-03": 2426.0
+      },
+      "price_change_pct": -2.99,
+      "pre_close": 2703.7,
+      "post_open": 2622.8
+    },
+    "transcript": {
+      "status": 200,
+      "transcript_links": [
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8bc8c7dd-23d0-4cf2-bcdf-620769ed0d1a.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/99e65c90-6bb0-4984-ac71-2a0f0eb4cc7f.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cfd25bff-1623-40b0-a6d6-c8ddab10b398.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/095fd538-6e08-4480-9795-3d6c9607cc85.pdf"
+        },
+        {
+          "text": "Transcript",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0fa40d4c-f4d4-4d36-80cc-86be1f64817e.pdf"
+        }
+      ],
+      "links_found": 32,
+      "preview": "Documents Announcements Recent Important Search All Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011. 2d - Smiti Holding pledged 23,85,000 shares on 11-Mar-2026; promoter encumbrance now 5.13%. Announcement under Regulation 30 (LODR)-Newspaper Publication 11 Mar - SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year fr"
+    }
+  }
+]
